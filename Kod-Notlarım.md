@@ -13,11 +13,10 @@ Projeniz içerisinde oluşacak hataları try-catch yardımıyla yakalamanız ve 
 
 `try{
    // Kodunuz
-`}
-  catch (Exception e)
+catch (Exception e)
             {
                 // Oluşan hatayı loga bastık
                 LoggingHelper.LogException(this.ControllerContext.RouteData.Values["controller"].ToString()+" -> "+this.ControllerContext.RouteData.Values["action"].ToString(), "Mobil Home'da Hata Oluştu !", e.ToString());
 
                 return JToken.Parse(@"{ error: true,msg:'Bilinmeyen bir hata gerçekleşti !'}");
-            }`
+            } `
