@@ -20,3 +20,6 @@ Projeniz içerisinde oluşacak hataları try-catch yardımıyla yakalamanız ve 
  `return JToken.Parse(@"{ error: true,msg:'Bilinmeyen bir hata gerçekleşti !'}");`
             
 `}`
+
+[# locationHelper.js](https://github.com/emirhanpervanlar/kod-notlar-m/blob/master/locationHelper.js)
+Verilen iki konum arasındaki mesafeyi hesaplamamızı sağlayan basit kod parçaçığı
