@@ -23,3 +23,6 @@ Projeniz içerisinde oluşacak hataları try-catch yardımıyla yakalamanız ve 
 
 [# locationHelper.js](https://github.com/emirhanpervanlar/kod-notlar-m/blob/master/locationHelper.js)
 Verilen iki konum arasındaki mesafeyi hesaplamamızı sağlayan basit kod parçaçığı
+
+[# React-Native-TextInput-Float-Mask.js](https://github.com/emirhanpervanlar/kod-notlar-m/blob/master/React-Native-TextInput-Float-Mask.js)
+React Native içerisinde kullanılan inputların decimal karakterlere göre maskelenmesine yardımcı olan bu kod parçacığı size kütüphanesiz bir şekilde kolay bir yoldan çözüm sağlamaktadır. Özel karakter kontrolü yaptığı için sadece "," karakterine izin verilmektedir.
