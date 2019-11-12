@@ -35,4 +35,4 @@ Klavye de basılan tuşa karşılık apiden veri alıp listeye dolduruyor. Liste
 
 [# Laravel Soundex Example.php](https://github.com/emirhanpervanlar/kod-notlar-m/blob/master/Laravel%20Soundex%20Example.php)
 
-Laravel içerisinde parametre olarak bulunmaya soundex ifadesi Mysql'in çok güzel özelliklerinden bir tanesidir. Kelimenin telafuzunda kulağa gelen benzerliği ifade etmektedir dersek yanlış olmaz. Arama işlemlerinde büyük kolaylık sağlayan bu kod parçacığı arama yapılan kelime ve cümlelerin benzerliklerine göre çeşitli verileri size sunabilmektedir. Laravel içerisinde whereRaw özelliğinin içerisine entegre ederek kullandığım örnek kod parçağını inceleyebilirsiniz.
+Laravel içerisinde parametre olarak bulunmaya soundex ifadesi Mysql'in çok güzel özelliklerinden bir tanesidir. Kelimenin telafuzunda kulağa gelen benzerliği ifade etmektedir dersek yanlış olmaz. Arama işlemlerinde büyük kolaylık sağlayan bu kod parçacığı arama yapılan kelime ve cümlelerin benzerliklerine göre çeşitli verileri size sunabilmektedir. Laravel içerisinde whereRaw özelliğinin içerisine entegre ederek kullandığım örnek kod parçacığını inceleyebilirsiniz.
