@@ -31,4 +31,8 @@ React Native içerisinde kullanılan inputların decimal karakterlere göre mask
 
 [# Ajax SearchBox Example.html](https://github.com/emirhanpervanlar/kod-notlar-m/blob/master/Ajax%20SearchBox%20Example.html)
 
-Klavye de basılan tuşa karşılık apiden veri alıp listeye dolduruyor. Listeden seçilen itemin detaylarını apiden alıp belirli bir alana parse ediyor.
+Klavye de basılan tuşa karşılık apiden veri alıp listeye dolduruyor. Listeden seçilen itemin detaylarını apiden alıp belirli bir alana parse ediyor. Örnek api kodlarını Laravel Soundex Example.php dosyasında bulabilirsiniz.
+
+[# Laravel Soundex Example.php](https://github.com/emirhanpervanlar/kod-notlar-m/blob/master/Laravel%20Soundex%20Example.php)
+
+Laravel içerisinde parametre olarak bulunmaya soundex ifadesi Mysql'in çok güzel özelliklerinden bir tanesidir. Kelimenin telafuzunda kulağa gelen benzerliği ifade etmektedir dersek yanlış olmaz. Arama işlemlerinde büyük kolaylık sağlayan bu kod parçacığı arama yapılan kelime ve cümlelerin benzerliklerine göre çeşitli verileri size sunabilmektedir. Laravel içerisinde whereRaw özelliğinin içerisine entegre ederek kullandığım örnek kod parçağını inceleyebilirsiniz.
