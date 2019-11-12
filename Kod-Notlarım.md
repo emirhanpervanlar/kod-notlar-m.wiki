@@ -28,3 +28,7 @@ Verilen iki konum arasındaki mesafeyi hesaplamamızı sağlayan basit kod parç
 [# React-Native-TextInput-Float-Mask.js](https://github.com/emirhanpervanlar/kod-notlar-m/blob/master/React-Native-TextInput-Float-Mask.js)
 
 React Native içerisinde kullanılan inputların decimal karakterlere göre maskelenmesine yardımcı olan bu kod parçacığı size kütüphanesiz bir şekilde kolay bir yoldan çözüm sağlamaktadır. Özel karakter kontrolü yaptığı için sadece "," karakterine izin verilmektedir.
+
+[# Ajax SearchBox Example.html](https://github.com/emirhanpervanlar/kod-notlar-m/blob/master/Ajax%20SearchBox%20Example.html)
+
+Klavye de basılan tuşa karşılık apiden veri alıp listeye dolduruyor. Listeden seçilen itemin detaylarını apiden alıp belirli bir alana parse ediyor.
